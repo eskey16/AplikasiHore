@@ -39,7 +39,7 @@ public class Homeview extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel1.setBackground(new java.awt.Color(153, 153, 255));
+        jPanel1.setBackground(new java.awt.Color(255, 102, 255));
 
         lblWelcome.setBackground(new java.awt.Color(204, 255, 255));
 
